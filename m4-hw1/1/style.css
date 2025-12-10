@@ -1,0 +1,32 @@
+input {
+  padding: 6px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+}
+
+input.ok {
+  border-color: #3cb371;
+}
+
+input.error {
+  border-color: #e74c3c;
+}
+
+#hint {
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+#hint.ok {
+  color: #3cb371;
+}
+
+#hint.error {
+  color: #e74c3c;
+}
+
+button:disabled {
+  opacity: 0.5;
+}
